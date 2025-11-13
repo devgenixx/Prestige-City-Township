@@ -119,8 +119,8 @@ export const ContactForm = ({ contactmodal, setContactModal }) => {
 
           <button
             type="submit"
-            className={`w-full py-2 text-neutral-800 hover:text-white rounded-md transition-all text-lg font-semibold !mt-6 ${
-              loading ? "bg-gray-500" : "bg-Brigadeyellow hover:bg-neutral-800"
+            className={`w-full py-2 text-PrestigeGrey hover:text-white rounded-md transition-all text-lg font-medium !mt-6 ${
+              loading ? "bg-gray-500" : "bg-PrestigeBrown hover:bg-neutral-800"
             }`}
             disabled={loading}
           >
